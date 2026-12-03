@@ -1,0 +1,15 @@
+PASS Run 返回成功 | ok=True
+PASS 小文件落盘且大小正确 | C:\Users\jiasi\AppData\Local\Temp\h3e2e_24c08742178d4ba2a1d97c8f938a16df\models\h3\vae\encoder_temporal.ncnn.param len=3217
+PASS 大文件落盘且大小正确 | len=8388731 expect=8388731
+PASS 临时目录无 .part 残留 | left=0
+PASS 触发了 Range 续传 | rangeHits=4
+PASS 续传起点非 0 | start=3863991
+PASS 程序包落盘且大小一致 | len=13267952
+PASS 进度回调有产出 | logs=19
+PASS 二次运行幂等成功 | ok=True
+PASS 程序包大小不符时返回失败 | ok=False
+PASS 大小不符时保留文件未删
+PASS 全源失败返回 false | ok=False
+PASS 清单 core=11 | 11
+PASS 清单 full=43 | 43
+==== fail=0 ====

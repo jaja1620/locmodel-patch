@@ -1,0 +1,6 @@
+EXE=C:\Users\jiasi\AppData\Roaming\Tencent\Marvis\User\oAN1i2a0fVAITIdl93aRLTkg_DYY\workspace\conv_907b822f6b674d8f8b716bf80f989370\temp\repo300\v3.4.0\dist\LocModel下载器_v3.4.0.exe
+TITLE=LocModel 模型下载器 v3.4.0
+BUTTON_COUNT=0
+SHOT=C:\Users\jiasi\AppData\Roaming\Tencent\Marvis\User\oAN1i2a0fVAITIdl93aRLTkg_DYY\workspace\conv_907b822f6b674d8f8b716bf80f989370\temp\repo300\v3.4.0\evidence\gui-v3.4.0.png 1430x900
+ENG_BTN=0
+closed

@@ -1,0 +1,19 @@
+StrataModelsE2E start
+CHECK OK   tiers=5 -> 5
+CHECK OK   dedup files=25 -> 25
+CHECK OK   raw files=38 -> 38
+CHECK OK   all bytes=137425942488
+CHECK OK   ctor+show
+CHECK OK   title=[Strata 专用模型（LocModel 3.9）：Qwen4-35B-A3B-Strata 下载与路径分析]
+CHECK OK   checkboxes=6
+CHECK OK   listboxes=1
+CHECK OK   textboxes=2
+CHECK OK   defaultChecked=0
+CHECK OK   png=evidence\gui-strata-models.png 18006
+CHECK OK   engines ctor+show
+CHECK OK   engines title=[引擎子系统（LocModel 3.8 起：strata / magnitude；3.9 扩展家族矩阵 + 专用模型）]
+CHECK OK   engines strata group checkboxes=11 -> 11
+CHECK OK   engines magnitude group checkboxes=2 -> 2
+CHECK OK   engines has StrataModels button
+CHECK OK   engines png=evidence\gui-engines.png
+RESULT ok=17 bad=0

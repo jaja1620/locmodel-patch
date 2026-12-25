@@ -1,0 +1,192 @@
+﻿ModelsDir=G:\AI-Models
+AllCount=34 image=18 text=16
+TextCatalogSource=SCAN count=16
+ImageCatalogSource=SCAN count=18
+ListBoxCount=34
+StatusText=���ڴ� LocModel ��ȡ��
+DirState=LocModel Ĭ��Ŀ¼�� G:\AI-Models    ����ǰһ�£�LocModel ��ֱ��ʶ��
+Sites=https://hf-mirror.com
+SiteCount=1 state=ֻʹ�ñ���λ���վ�㣨���� / �������� / ����һ�£����������Ĭ�� https://hf-mirror.com���޸ĺ��Զ����棬������������վ�㶵�ס����Կ���ģ���ã�ʵ�� https://hf-mirror.com �Ѻ�����ȫ��Ȩ�أ�վ����λ�������ģ�������� github.com����������ģ���� dl.fbaipublicfiles.com����Ϊ���Ե�ַ����������Ƶģ���ã�Ȩ���� HF �ֿ� nihui-szyl/h3-ncnn��https://hf-mirror.com ������ض�������ʱ�Զ����߹ٷ�����������־��ע��������� github.com/nihui/h3-ncnn-vulkan ���Ե�ַ��
+SiteBox=720x48 visible=False
+Mirrors=https://hf-mirror.com
+-- v3.1.5 �Կ�����ϵͳ --
+VerPolicy=OK Versions=[3.9,3.8,3.7.1,3.6.5,3.6,3.5,3.3,3.1] Default=3.9
+VerLipsync=OK 3.6.5=True 3.6=False
+Detect365=OK -> 3.6.5 Detect36=OK -> 3.6
+LipVariants=OK count=2
+  hq files=16 dup=False bytes=40117730791(37.36 GB)
+  low files=16 dup=False bytes=25919703367(24.14 GB)
+LipVerifyEmpty=OK missing=16/16
+LipRoot=C:\Users\jiasi\AppData\Local\LocModelData\lipsync Existing=ok
+LipSiteNoteHasHfMirror=OK �Կ���ģ����վ�㣺https://hf-mirror.com��ʵ���Ѻ��ǶԿ���ȫ��Ȩ�أ�����վ����λ�������ģ���������� github.com/MeiGen-AI/InfiniteTalk����������ģ���� dl.fbaipublicfiles.com�������þ��Ե�ַ��������վ����λ��
+TokenMask=OK long=sk-1********cdef short=*****
+TokenLooksSecret=OK
+SettingsReadOnly=OK ���� token չʾ= HasHfToken=True lipsync_variant=
+LipsyncVariantField=��3.6.5�ֶ� ExtraSettings=7
+-- v3.2.0 ������Ƶ��ϵͳ --
+H3Groups=OK count=2
+  core files=11 dup=False bytes=72071739945(67.12 GB)
+  full files=43 dup=False bytes=206041947716(191.89 GB)
+H3CoreSubsetOfFull=OK minVersion=3.7.1 repo=nihui-szyl/h3-ncnn
+H3VerifyEmpty=OK missing=11/11
+H3ModelsRoot=D:\AI-Models\h3video ProgramRoot=C:\Users\jiasi\AppData\Local\LocModelData\h3video
+H3ProgramPkg=h3-ncnn-vulkan-20261127-windows.zip size=13267952 sources=1 probe=1
+H3SiteNote=������ƵȨ�زֿ� nihui-szyl/h3-ncnn �� hf-mirror.com �� 308 �ض��� huggingface.co���òֿ⾵����Ч��������վ��ɱ���Ĭ�����������Զ����䣻������� github.com/nihui/h3-ncnn-vulkan�����Ե�ַ��������վ����λ��
+H3VersionGate=OK 3.7.1=True/LocModelData 3.6.5=False/LocModel
+Detect371=OK -> 3.7.1
+DataDirOrder=OK first=C:\Users\jiasi\AppData\Local\LocModelData count=7
+DataDirRead=DataDir=C:\Users\jiasi\AppData\Local\LocModelData portable=False migrated=from %LOCALAPPDATA%\LocModel HasV37Settings=True V37Fields=13
+-- v3.4.0 ������ϵͳ��strata / magnitude �������--
+EngVersionGate=OK 3.9=True/True/True/True 3.8=True/True/False/False 3.7.1=False/False
+EngCatalog=OK strata=45files/11groups magnitude=6files/2groups sum=51
+EngBytes=OK strataCore=111290 strataControl=65514340 strataFamEngine=2337487149 magnitudeCore=41686611 magnitudeExtra=878357818
+EngUrl=OK https://github.com/Niko1221/Strata/releases/download/v0.2.41/install.ps1 | https://github.com/magnitudedev/magnitude/releases/download/@magnitudedev/cli@0.3.51/��
+EngLegacyUrl=OK https://github.com/Niko1221/Strata/releases/download/v0.2.33/strata-hy4-0.1.83-windows-x86_64-cuda-cuda12.tar.gz
+EngRoot=OK strata=[C:\Users\jiasi\AppData\Local\LocModelData\strata] magnitude=[C:\Users\jiasi\AppData\Local\LocModelData\magnitude]
+EngAnalyze=OK strata=δ��װ/0of45/47hits magnitude=Ŀ¼���ڵ��嵥�ļ�ȱʧ/0of6/9hits
+EngModels=OK tiers=5 files=25 tokenizerDup=18 defaultOn=0 repo=strata-engine/Qwen4-35B-A3B-Strata
+EngModelsBytes=OK compact=26800993692 all=137425942488
+EngModelsUrl=OK https://hf-mirror.com/strata-engine/Qwen4-35B-A3B-Strata/resolve/main/Qwen4-35B-A3B-Compact-v3.strata root=[C:\Users\x\AppData\Local\LocModelData\strata\models\Qwen4-35B-A3B-Strata]
+EngModelsAnalyze=OK empty=0/12 bytes=0
+EngDetect39=OK -> 3.9 [exe �汾�� 3.9.0]
+-- v3.4.1 ͼ��/��Ƶ�嵥�����ع� --
+ImgFix.Repo=OK kre=realrebelai/KREA-2_GGUFs moss=leejet/MOSS-Image-SFT-GGUF wan=city96/Wan2.1-I2V-14B-480P-gguf
+ImgFix.Slug=OK kreaDir=krea-2-turbo mossDir=moss-image
+ImgFix.Quants=OK krea=5 moss=4 wan=1
+ImgFix.Deps=OK krea=True moss=True wan=True
+ImgFix.StrayDep=OK stray=0 subpathDeps=22 imageModels=18
+ImgFix.Tpl=OK kreaTpl=TURBO/Krea-2-Turbo-{q}.gguf
+-- v3.0.0 ������Ƭ���� --
+BuiltinMirrors=https://hf-mirror.com HasM1M2=False
+SegConnections=4 MinSegMB=8 SegmentEnabled=True Cfg=C:\Users\jiasi\AppData\Roaming\Tencent\Marvis\User\oAN1i2a0fVAITIdl93aRLTkg_DYY\workspace\conv_907b822f6b674d8f8b716bf80f989370\temp\repo300\v3.4.1\dist\LocModel������_��������.txt CfgExists=False
+SegCombo=3/4 �����ӣ��Ƽ��� SegState=972x18
+  Plan(3221225472B,2Ƭ) ok=True ÿƬ��1536.0MB sum=3221225472
+  Plan(3221225472B,4Ƭ) ok=True ÿƬ��768.0MB sum=3221225472
+  Plan(3221225472B,8Ƭ) ok=True ÿƬ��384.0MB sum=3221225472
+  Plan(5368709127B,2Ƭ) ok=True ÿƬ��2560.0MB sum=5368709127
+  Plan(5368709127B,4Ƭ) ok=True ÿƬ��1280.0MB sum=5368709127
+  Plan(5368709127B,8Ƭ) ok=True ÿƬ��640.0MB sum=5368709127
+  Plan(1099511627776B,2Ƭ) ok=True ÿƬ��524288.0MB sum=1099511627776
+  Plan(1099511627776B,4Ƭ) ok=True ÿƬ��262144.0MB sum=1099511627776
+  Plan(1099511627776B,8Ƭ) ok=True ÿƬ��131072.0MB sum=1099511627776
+SegDetect.None=False
+SitePolicy=OK DefaultSites=[https://hf-mirror.com] NoHfCom=True
+SiteFollow=OK ֻ��һ��վ�� �� HfBases=[https://example.org] Mirrors=[https://example.org]
+SiteEmptyFallback=OK ����λ �� HfBases=[https://hf-mirror.com] Mirrors=[https://hf-mirror.com]
+SegDetect.HasSeg=True Progress=40
+HfBases=https://hf-mirror.com
+QuantCount=4 title=Qwen-Image 2.1
+DepsShown=5 size=�ֱ���/����: Q3_K   ��   ��Сδ֪
+FormSize=1430x900 ListBox=326x419 visible=False
+DetailPanel=896x437 DepsList=850x190
+-- ǰ 6 ���б��� --
+  0: Qwen-Image 2.1 | image | ���� 4
+  1: Z-Image Turbo | image | ���� 4
+  2: Qwen-Image | image | ���� 6
+  3: Qwen-Image-Edit | image | ���� 6
+  4: FLUX.1 schnell | image | ���� 3
+  5: FLUX.2 klein 4B | image | ���� 2
+-- �����л� --
+  ͼ��ģ�� -> 11 ��
+  ��Ƶģ�� -> 7 ��
+  ���� / ���� -> 16 ��
+-- v2.4.2 �汾���� --
+  3.9: label=LocModel 3.9��Ĭ�ϣ� temp=_locmodel_dl_tmp\lmv23 lora=True comfy=True token=True accelNodes=True ghMirror=True catalogSpec=True imgAuthority=0 scanPart=True images=13 imgSpec=0
+  3.8: label=LocModel 3.8 temp=_locmodel_dl_tmp\lmv23 lora=True comfy=True token=True accelNodes=True ghMirror=True catalogSpec=True imgAuthority=0 scanPart=True images=13 imgSpec=0
+  3.7.1: label=LocModel 3.7.1 temp=_locmodel_dl_tmp\lmv23 lora=True comfy=True token=True accelNodes=True ghMirror=True catalogSpec=True imgAuthority=0 scanPart=True images=13 imgSpec=0
+  3.6.5: label=LocModel 3.6.5 temp=_locmodel_dl_tmp\lmv23 lora=True comfy=True token=True accelNodes=True ghMirror=True catalogSpec=True imgAuthority=0 scanPart=True images=13 imgSpec=0
+  3.6: label=LocModel 3.6 temp=_locmodel_dl_tmp\lmv23 lora=True comfy=True token=True accelNodes=True ghMirror=True catalogSpec=True imgAuthority=0 scanPart=True images=13 imgSpec=0
+  3.5: label=LocModel 3.5 temp=_locmodel_dl_tmp\lmv23 lora=True comfy=True token=True accelNodes=True ghMirror=True catalogSpec=True imgAuthority=0 scanPart=True images=13 imgSpec=0
+  3.3: label=LocModel 3.3 temp=_locmodel_dl_tmp\lmv23 lora=True comfy=True token=False accelNodes=False ghMirror=False catalogSpec=False imgAuthority=1 scanPart=False images=13 imgSpec=0
+  3.1: label=LocModel 3.1 temp=_locmodel_dl_tmp lora=False comfy=False token=False accelNodes=False ghMirror=False catalogSpec=False imgAuthority=2 scanPart=False images=12 imgSpec=0
+DefaultVersion=3.9 Normalize(3.6.0)=3.6 Normalize(v3.6)=3.6 Normalize(3.6.0-beta)=3.6 Normalize(3.5.0)=3.5 Normalize(v3.5)=3.5 Normalize(3.5.0-beta)=3.5 Normalize(9.9)=3.9
+-- v3.1.0 ����ǰ���� --
+  IsReady.done(δ֪��С)=True done(����2048)=True half(��.part)=False empty=False short(����4096)=False missing=False null=False
+  HasMmproj.dir=True ��Ŀ¼=False
+  Suffix(true)=���Ѵ��ڣ� Suffix(false)=[]
+  CountText(3,1)=���ν����ص��ļ����� 3 ��Ѵ��� 1 �
+  RowText=���ļ�  x  ��  y���Ѵ��ڣ� Exists=True DrawColor=CExists(Green)
+  -- ��ʵĿ¼������G:\AI-Models��--
+    z-image-turbo quant=Q3_K ����=���ν����ص��ļ����� 4 ��Ѵ��� 3 �
+      [��ɫ] ���ļ�  leejet/Z-Image-Turbo-GGUF  ��  z_image_turbo-Q3_K.gguf���Ѵ��ڣ�
+      [����] ���� ���������image\common������
+      [��ɫ] ����    unsloth/Qwen3-4B-Instruct-2507-GGUF  ��  Qwen3-4B-Instruct-2507-Q4_K_M.gguf���Ѵ��ڣ�
+      [��ɫ] ����    Comfy-Org/z_image_turbo  ��  ae.safetensors���Ѵ��ڣ�
+      �ϼ� 4 ���ɫ 3 ��
+    qwen-image-2.1 quant=Q3_K ����=���ν����ص��ļ����� 5 ��Ѵ��� 3 �
+      [��ɫ] ���ļ�  leejet/Qwen-Image-2.1-GGUF  ��  qwen_image_2.1-Q3_K.gguf���Ѵ��ڣ�
+      [����] ���� ���������image\common������
+      [����] ����    Qwen/Qwen3-VL-8B-Instruct-GGUF  ��  Qwen3VL-8B-Instruct-Q4_K_M.gguf
+      [��ɫ] ����    Qwen/Qwen3-VL-8B-Instruct-GGUF  ��  mmproj-Qwen3VL-8B-Instruct-F16.gguf���Ѵ��ڣ�
+      [��ɫ] ����    Comfy-Org/Qwen-Image-2.1  ��  qwen_image_2.1_vae_bf16.safetensors���Ѵ��ڣ�
+      �ϼ� 5 ���ɫ 3 ��
+  ������֤���Ѵ�������ɫ����=281��>20 ��Ϊ���̳ɹ�����δ��������ɫ����=1
+Detect=3.9 (exe �汾�� 3.9.0)
+SpecFields=16/34
+  SpecSample=qwen3.8-flash-next -> ģ�͹��180B������ 6B�� �� ������ 256K �� 48 ��
+  SpecSample=qwen3.8-27b -> ģ�͹��27B �� ������ 256K �� 64 ��
+  SpecSample=muse-glimmer-30b -> ģ�͹��30B �� ������ 128K �� 64 ��
+MaskToken=hf_****c81 short=**** empty=(��)
+-- ͼ���嵥�˶���־ (3.9) --
+  LocModel 3.9 ͼ��/��Ƶ�嵥����ɨ��Ϊ׼��ɨ�� 15 �� / ���� 13 ����
+  �� wan2.1-i2v-14b-480p �� city96/Wan2.1-I2V-14B-480P-gguf������ 1 �������� 0��
+  �� qwen-image-2.1 �� leejet/Qwen-Image-2.1-GGUF������ 4 �������� 1��
+  �� minimax-h3-image �� Hearthscale/MiniMax-H3-Image-GGUF������ 4 �������� 1��
+  �� krea-2-turbo �� realrebelai/KREA-2_GGUFs������ 5 �������� 1��
+  �� moss-image �� leejet/MOSS-Image-SFT-GGUF������ 4 �������� 1��
+  �� z-image-turbo �� leejet/Z-Image-Turbo-GGUF������ 4 �������� 1��
+  �� qwen-image �� QuantStack/Qwen-Image-GGUF������ 6 �������� 1��
+  �� flux1-schnell �� leejet/FLUX.1-schnell-gguf������ 0 �������� 0��
+  �� flux2-klein-4b �� leejet/FLUX.2-klein-4B-GGUF������ 2 �������� 1��
+  �� qwen-image-edit �� unsloth/Qwen-Image-Edit-2511-GGUF������ 6 �������� 0��
+  �� umt5-xxl-encoder �� city96/umt5-xxl-encoder-gguf������ 1 �������� 0��
+  �� wan2.2-ti2v-5b �� QuantStack/Wan2.2-TI2V-5B-GGUF������ 3 �������� 1��
+  �� ltx-2.3 �� unsloth/LTX-2.3-GGUF������ 5 �������� 1��
+  �� sulphur-3 �� Abiray/Sulphur-3-GGUF������ 3 �������� 0��
+  �� wan2.2-i2v-a14b �� QuantStack/Wan2.2-I2V-A14B-GGUF������ 5 �������� 0��
+  + ���� wan2.1-i2v-14b-480p��city96/Wan2.1-I2V-14B-480P-gguf������ 1 ����
+  + ���� krea-2-turbo��realrebelai/KREA-2_GGUFs������ 5 ����
+  + ���� moss-image��leejet/MOSS-Image-SFT-GGUF������ 4 ����
+  + ���� umt5-xxl-encoder��city96/umt5-xxl-encoder-gguf������ 1 ����
+  + ���� sulphur-3��Abiray/Sulphur-3-GGUF������ 3 ����
+  ���� 5 �� ���� 0 �� ���ձ�����ʾ 0
+AuthHF=Bearer hf_****c81 AuthMirror=(��Я��) AuthOther=(��Я��)
+InlineParts(scanTree)=7
+  part  �� Qwen3VL-8B-Instruct-Q4_K_M.gguf.part  4.68 GB
+  part  �� flux3-image-klein-Q4_K.gguf.part  8.2 MB
+  part  �� Krea-2-Turbo-Q6_K.gguf.part  200.7 MB
+  part  �� minimax_h3_ref2va_pruned-Q3_K.gguf.part  3.44 GB
+  part  �� DeepSeek-V4-Pro-Qwen3.5-4B-UNCENSORED-heretic.f16.gguf.part  668 MB
+  part  �� gemma-4-E4B-it-UD-Q4_K_XL.gguf.part  3.2 GB
+  part  �� Qwen3.5-9B-UD-Q4_K_XL.gguf.part  2.19 GB
+-- ������岼�� --
+  selOk=34 selFail=0 specRows=16 overlap=0
+  lastDesc=ģ�͹��117B������ 5.1B�� �� ������ 128K �� 36 �� | OpenAI ��Դ��� MoE��ר�ҷ��ڴ�Ҳ���ܳ������ٶ�
+  lastRepo=�ֿ�: unsloth/gpt-oss-120b-GGUF lastSize=�ֱ���/����: Q4_K_M   ��   62.8 GB��catalog ������
+-- v3.1.2 ������������Ŀ¼ + ���� --
+  CfgPath=C:\Users\jiasi\AppData\Local\Temp\locmodel_dest_dbce4e64372b458ea838a2e67db1b727\hubdest.txt
+  Load.���ļ�=OK mode=0 dir=[]
+  RoundTrip=OK mode=1 dir=[C:\Users\jiasi\AppData\Local\Temp\locmodel_dest_dbce4e64372b458ea838a2e67db1b727\�Զ��� Ŀ¼]
+  IsReady=OK �Զ����Ŀ¼=False ��Ŀ¼��=True mode=1 dir=[]
+  Normalize=OK quoted=[C:\Users\jiasi\AppData\Local\Temp\locmodel_dest_dbce4e64372b458ea838a2e67db1b727] empty=[] bad=[C:\abc]
+  Land=OK destDir=null��[E:\LocModels\owner__repo] custom��[C:\Users\jiasi\AppData\Local\Temp\locmodel_dest_dbce4e64372b458ea838a2e67db1b727\�Զ��� Ŀ¼\owner__repo]
+  BuildHubItems=OK mainDir=C:\Users\jiasi\AppData\Local\Temp\locmodel_dest_dbce4e64372b458ea838a2e67db1b727\hubmain\owner__repo dest0=C:\Users\jiasi\AppData\Local\Temp\locmodel_dest_dbce4e64372b458ea838a2e67db1b727\hubmain\owner__repo\model-Q4_K_M.gguf size=[4096,512]
+  ����FIFO=OK count=3 head=o/a/Q4 �ظ�����=True note=[������������ͬ����ͬ�ֿ� + ͬ������ + ͬĿ��Ŀ¼����������]
+  ��������=OK ����=5 count=8 ���ޱ���=True note=[�������������� 8 ��δ��ʼ���񣩣���ȴ���ɻ�㡸��ն��С�]
+  ȡ���������=OK before=8 after=8
+  ��ն���=OK count=0 label=[���ض��У����У������ 8 ����]
+  v312.sum ok=10 fail=0
+-- v3.1.3 ��ť״̬ + ��ʵ�� --
+  �汾��=OK title=[LocModel ģ�������� v3.4.1]
+  ����̬=OK btnDownload=True btnCancel=False
+  ��������=OK btnDownload=False btnCancel=False
+  ִ����=OK btnDownload=True btnCancel=True
+  ȡ����=OK btnDownload=True btnCancel=False
+  FinishJob=OK busy=False cancelling=False current=null btnDownload=True btnCancel=False
+  ���п����ı�=OK [���ض��У����У������ 8 ����]
+  ����æʱ�ı�=OK [���ض��У������� �� �ȴ� 1 �� / ���� 8]
+  ��ʵ������=SKIP(�ⲿʵ��ռ��) first=False second=False name=[Local\LocModelDownloader_SingleInstance_v3]
+  v313.sum ok=8 fail=0
+MismatchState=LocModel Ĭ��Ŀ¼�� G:\AI-Models    ����ǰΪ�Զ���Ŀ¼����Ĭ��Ŀ¼��һ�£�
+MismatchSameDir=False
+
